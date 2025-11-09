@@ -1,0 +1,7 @@
+{
+  "name": "Be Extraordinary AI Assistant",
+  "description": "An AI-powered assistant for a Transformational Business Coach, helping creative entrepreneurs turn brilliance into a profitable, sustainable business. Features include chat, search-grounded research, video analysis, audio transcription, text-to-speech, image-to-video generation, and a real-time conversational AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
